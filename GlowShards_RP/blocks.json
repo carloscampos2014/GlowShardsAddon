@@ -1,5 +1,9 @@
 {
-  "format_version": [1, 1, 0],
+  "format_version": [
+    1,
+    1,
+    0
+  ],
   "glowshards:anfibrilho_amarelo": {
     "textures": "anfibrilho_amarelo",
     "sound": "glass"
@@ -26,6 +30,42 @@
   },
   "glowshards:anfibrilho_vermelho": {
     "textures": "anfibrilho_vermelho",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_branco": {
+    "textures": "anfibrilho_branco",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_cinza_claro": {
+    "textures": "anfibrilho_cinza_claro",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_cinza": {
+    "textures": "anfibrilho_cinza",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_preto": {
+    "textures": "anfibrilho_preto",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_laranja": {
+    "textures": "anfibrilho_laranja",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_lima": {
+    "textures": "anfibrilho_lima",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_ciano": {
+    "textures": "anfibrilho_ciano",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_azul_claro": {
+    "textures": "anfibrilho_azul_claro",
+    "sound": "glass"
+  },
+  "glowshards:anfibrilho_magenta": {
+    "textures": "anfibrilho_magenta",
     "sound": "glass"
   }
 }

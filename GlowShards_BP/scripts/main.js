@@ -2,7 +2,9 @@ import { world, BlockPermutation } from "@minecraft/server";
 
 const GLOW_PREFIX = "glowshards:anfibrilho_";
 
-// Offsets around the placed block to extend illumination (~25 blocks radius)
+// Offsets around the placed block to extend illumination (~40 blocks radius):
+// anéis de luz invisível a 10 e a 25 blocos (cada light_block nível 15
+// ilumina até 15 blocos), nas 8 direções horizontais e na vertical.
 const LIGHT_OFFSETS = [
   { x: 10, y: 0, z: 0 },
   { x: -10, y: 0, z: 0 },
@@ -12,7 +14,18 @@ const LIGHT_OFFSETS = [
   { x: 10, y: 0, z: -10 },
   { x: -10, y: 0, z: 10 },
   { x: -10, y: 0, z: -10 },
-  { x: 0, y: 10, z: 0 }
+  { x: 25, y: 0, z: 0 },
+  { x: -25, y: 0, z: 0 },
+  { x: 0, y: 0, z: 25 },
+  { x: 0, y: 0, z: -25 },
+  { x: 25, y: 0, z: 25 },
+  { x: 25, y: 0, z: -25 },
+  { x: -25, y: 0, z: 25 },
+  { x: -25, y: 0, z: -25 },
+  { x: 0, y: 10, z: 0 },
+  { x: 0, y: -10, z: 0 },
+  { x: 0, y: 25, z: 0 },
+  { x: 0, y: -25, z: 0 }
 ];
 
 function getLightPermutation() {

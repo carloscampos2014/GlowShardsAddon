@@ -24,6 +24,33 @@
     },
     "anfibrilho_vermelho": {
       "textures": "textures/blocks/anfibrilho_vermelho"
+    },
+    "anfibrilho_branco": {
+      "textures": "textures/blocks/anfibrilho_branco"
+    },
+    "anfibrilho_cinza_claro": {
+      "textures": "textures/blocks/anfibrilho_cinza_claro"
+    },
+    "anfibrilho_cinza": {
+      "textures": "textures/blocks/anfibrilho_cinza"
+    },
+    "anfibrilho_preto": {
+      "textures": "textures/blocks/anfibrilho_preto"
+    },
+    "anfibrilho_laranja": {
+      "textures": "textures/blocks/anfibrilho_laranja"
+    },
+    "anfibrilho_lima": {
+      "textures": "textures/blocks/anfibrilho_lima"
+    },
+    "anfibrilho_ciano": {
+      "textures": "textures/blocks/anfibrilho_ciano"
+    },
+    "anfibrilho_azul_claro": {
+      "textures": "textures/blocks/anfibrilho_azul_claro"
+    },
+    "anfibrilho_magenta": {
+      "textures": "textures/blocks/anfibrilho_magenta"
     }
   }
 }
